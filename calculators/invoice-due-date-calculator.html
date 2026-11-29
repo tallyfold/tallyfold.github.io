@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invoice Due Date Calculator: 30 Days From Invoice Date, End of Month Terms | Wrensum</title>
+<meta name="description" content="Free invoice due date calculator. Type the invoice date and your payment terms (7, 14, 30 or 60 days, end of month, 30 days end of month) to see the due date and the day it falls on.">
+<link rel="canonical" href="https://wrensum.com/calculators/invoice-due-date-calculator.html">
+<link rel="stylesheet" href="../styles.css"></head><body>
+<header class="site"><div class="wrap"><a class="brand" href="../index.html">Wrensum</a>
+<nav><a href="../index.html#tools">Tools</a><a href="../index.html#free">Free calculators</a></nav></div></header>
+<main class="wrap"><section class="hero"><h1>Invoice due date calculator</h1>
+<p class="lead">Type the invoice date and your payment terms to see the date the invoice falls due, the day of the week it lands on, and how many days are left or how many it is overdue.</p></section>
+<div class="panel">
+<label for="inv">Invoice date</label><input id="inv" type="date" value="2027-01-14">
+<label for="terms">Payment terms</label><select id="terms"><option value="days:7">7 days from the invoice date</option><option value="days:14">14 days from the invoice date</option><option value="days:30" selected>30 days from the invoice date</option><option value="days:60">60 days from the invoice date</option><option value="eom:0">End of the month of the invoice</option><option value="eomplus:30">30 days from the end of the month</option><option value="custom">Another number of days</option></select>
+<div id="cwrap" hidden><label for="cdays">Days from the invoice date</label><input id="cdays" type="number" min="0" max="3660" step="1" value="21" inputmode="numeric"></div>
+<p class="small" style="margin-top:18px">The invoice falls due on</p><p class="result" id="res">&nbsp;</p><p class="small" id="how"></p></div>
+<h2>What the terms mean</h2>
+<table><tr><th>Terms on the invoice</th><th>How the due date is counted</th><th>Invoice dated Thursday 14 January 2027</th></tr>
+<tr><td>7 days</td><td>Seven days after the invoice date</td><td>Thursday 21 January 2027</td></tr>
+<tr><td>14 days</td><td>Fourteen days after the invoice date</td><td>Thursday 28 January 2027</td></tr>
+<tr><td>30 days (often written &ldquo;net 30&rdquo;)</td><td>Thirty days after the invoice date</td><td>Saturday 13 February 2027</td></tr>
+<tr><td>60 days</td><td>Sixty days after the invoice date</td><td>Monday 15 March 2027</td></tr>
+<tr><td>End of month</td><td>The last day of the month the invoice is dated in</td><td>Sunday 31 January 2027</td></tr>
+<tr><td>30 days end of month</td><td>Thirty days after the last day of the invoice month</td><td>Tuesday 2 March 2027</td></tr></table>
+<p>The count starts the day after the invoice date, so an invoice dated the 14th on 7-day terms is due on the 21st. Months are counted by their real length: thirty days from 14 January is 13 February, not 14 February.</p>
+<h2>The same words can mean two things</h2>
+<p>&ldquo;30 days end of month&rdquo; is read two ways. Some firms mean thirty days after the end of the invoice month, which is what this calculator works out. Others mean the end of the month in which the thirty days run out. For an invoice dated 14 January 2027 the first reading gives 2 March and the second gives 28 February. If your customer pays on &ldquo;end of month&rdquo; terms, ask which they mean and put the due date itself on the invoice, so that nobody has to count.</p>
+<h2>When the date lands on a weekend</h2>
+<p>The calculator tells you when the due date is a Saturday or a Sunday and shows the next weekday. It does not move the date for you, and it does not know about bank holidays. Whether a payment due on a Saturday is expected on the Friday or the Monday depends on what you and your customer agreed.</p>
+<h2>Put the date on the invoice</h2>
+<p>An invoice that says &ldquo;Payment due by 13 February 2027&rdquo; is harder to misread than one that says &ldquo;30 days&rdquo;. The <a href="../tools/invoice-template.html">Invoice Template and Tracker</a> (&pound;4) works the due date out from your terms, prints it on the invoice, and keeps a log that marks each invoice paid, not due yet or overdue. It is also one of the four files in the <a href="../tools/sole-trader-bundle.html">Sole Trader Bookkeeping Bundle</a> (&pound;24).</p>
+<p>If a business customer has gone past the due date, the <a href="late-payment-interest-calculator.html">late payment interest calculator</a> shows what GOV.UK says you can add.</p>
+<p class="small">Built with AI and tested with the worked dates on this page. The payment terms are whatever you and your customer agreed: this page counts days, states no rule of law and is not legal advice.</p>
+<script>
+function dueDate(iso,mode,n){var p=/^(\d{4})-(\d{2})-(\d{2})$/.exec(iso||'');if(!p)return null;var y=+p[1],m=+p[2]-1,d=+p[3];var t=Date.UTC(y,m,d);var c=new Date(t);if(c.getUTCFullYear()!==y||c.getUTCMonth()!==m||c.getUTCDate()!==d)return null;n=Math.floor(n);if(!(n>=0)||n>3660)n=0;var D=86400000,due;if(mode==='eom')due=Date.UTC(y,m+1,0);else if(mode==='eomplus')due=Date.UTC(y,m+1,0)+n*D;else due=t+n*D;var u=new Date(due),w=u.getUTCDay(),next=w===6?due+2*D:(w===0?due+D:due);return{due:due,dow:w,weekend:w===0||w===6,nextWeekday:next,days:Math.round((due-t)/D)};}
+(function(){if(typeof document==='undefined')return;
+var W=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],M=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function fmt(t){var u=new Date(t);return W[u.getUTCDay()]+' '+u.getUTCDate()+' '+M[u.getUTCMonth()]+' '+u.getUTCFullYear()}
+function go(){var v=document.getElementById('terms').value,res=document.getElementById('res'),how=document.getElementById('how');
+document.getElementById('cwrap').hidden=v!=='custom';var mode,n;
+if(v==='custom'){mode='days';n=parseFloat(document.getElementById('cdays').value);if(!(n>=0))n=0;}else{mode=v.split(':')[0];n=parseFloat(v.split(':')[1]);}
+var r=dueDate(document.getElementById('inv').value,mode,n);
+if(!r){res.textContent='Enter the invoice date';how.textContent='';return;}
+res.textContent=fmt(r.due);var s='That is '+r.days+(r.days===1?' day':' days')+' after the invoice date.';
+if(r.weekend)s+=' It is a '+W[r.dow]+'; the next weekday is '+fmt(r.nextWeekday)+'.';
+var now=new Date(),today=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate()),left=Math.round((r.due-today)/86400000);
+s+=left>0?' From today that is '+left+(left===1?' day':' days')+' away.':(left===0?' That is today.':' From today that is '+(-left)+(left===-1?' day':' days')+' ago.');
+how.textContent=s;}
+['inv','terms','cdays'].forEach(function(i){document.getElementById(i).addEventListener('input',go);document.getElementById(i).addEventListener('change',go)});go();})();
+if(typeof module!=='undefined')module.exports={dueDate:dueDate};
+</script></main>
+<footer><div class="wrap"><p>Wrensum. Spreadsheet tools for UK sole traders and small firms.</p>
+<p>Wrensum is a trading name of Adam Turner, sole trader, 138 Eden Vale Road, Westbury, Wiltshire, BA13 3QF. hello@wrensum.com</p>
+<p><a href="../terms.html">Refunds and terms</a></p>
+<p>These tools are built with AI and each one is tested with worked figures before release. They are planning and record-keeping aids, not accounting, legal or tax advice.</p></div></footer>
+</body></html>
