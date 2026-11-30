@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Selling Fees and Profit Calculator: What You Keep After Marketplace Fees | Wrensum</title>
+<meta name="description" content="Free calculator for online sellers. Type the price, the item&#x27;s cost, postage and the site&#x27;s fees to see what you keep after fees, and the price you need to charge to clear the profit you want.">
+<link rel="canonical" href="https://wrensum.com/calculators/selling-fees-profit-calculator.html">
+<link rel="stylesheet" href="../styles.css"></head><body>
+<header class="site"><div class="wrap"><a class="brand" href="../index.html">Wrensum</a>
+<nav><a href="../index.html#tools">Tools</a><a href="../index.html#free">Free calculators</a></nav></div></header>
+<main class="wrap"><section class="hero"><h1>Selling fees and profit calculator</h1>
+<p class="lead">See what you actually keep from a sale once the marketplace's fees, the postage and the cost of the item have come out, and the price you would need to charge to clear the profit you want.</p></section>
+<div class="panel">
+<label for="sp">Selling price (&pound;)</label><input id="sp" type="number" min="0" step="0.5" value="20" inputmode="decimal">
+<label for="sc">What the item cost you to buy or make (&pound;)</label><input id="sc" type="number" min="0" step="0.5" value="8" inputmode="decimal">
+<label for="ss">Postage and packaging you pay yourself (&pound;)</label><input id="ss" type="number" min="0" step="0.1" value="3.20" inputmode="decimal">
+<label for="sf">Fees taken as a percentage of the price (%). Add them together if there is more than one.</label><input id="sf" type="number" min="0" max="99" step="0.1" value="10" inputmode="decimal">
+<label for="sx">Fixed fees for each sale or listing (&pound;)</label><input id="sx" type="number" min="0" step="0.05" value="0.30" inputmode="decimal">
+<label for="st">Profit you want from this sale (&pound;)</label><input id="st" type="number" min="0" step="0.5" value="8" inputmode="decimal">
+<p class="small" style="margin-top:18px">What you keep at this price</p><p class="result" id="res">&pound;6.50</p><p class="small" id="how"></p>
+<p class="small" style="margin-top:14px">Price needed for the profit you want</p><p class="result" id="res2">&pound;21.67</p><p class="small" id="how2"></p></div>
+<p class="small">The fee figures above are examples to type over. This page holds no marketplace's rates: fees differ from one site to the next and change, so take yours from the site's own fees page or from a recent sale.</p>
+<h2>The worked example</h2>
+<p>An item that cost &pound;8.00 sells for &pound;20.00. The site takes 10% of the price (&pound;2.00) and a fixed 30p, so fees are &pound;2.30. Postage and packaging cost you &pound;3.20. What is left is &pound;20.00 less &pound;2.30, &pound;3.20 and &pound;8.00: a profit of &pound;6.50, which is 32.5% of the price.</p>
+<p>To clear &pound;8.00 instead, the price has to be &pound;21.67. To break even, with nothing left over, it has to be &pound;12.78.</p>
+<table><tr><th>Selling price</th><th>Fees</th><th>What you keep</th><th>Share of the price</th></tr>
+<tr><td>&pound;15.00</td><td>&pound;1.80</td><td>&pound;2.00</td><td>13.3%</td></tr><tr><td>&pound;20.00</td><td>&pound;2.30</td><td>&pound;6.50</td><td>32.5%</td></tr>
+<tr><td>&pound;25.00</td><td>&pound;2.80</td><td>&pound;11.00</td><td>44.0%</td></tr><tr><td>&pound;30.00</td><td>&pound;3.30</td><td>&pound;15.50</td><td>51.7%</td></tr></table>
+<h2>Why you cannot just add the fee on top</h2>
+<p>A percentage fee is taken from the selling price, not from your costs. If your costs come to &pound;19.50 including the profit you want and the fee is 10%, adding 10% gives &pound;21.45, and the site then takes 10% of that, which leaves you short. The sum that works is to divide by what is left after the fee: &pound;19.50 divided by 0.90 is &pound;21.67. The higher the fee, the wider the gap between the two answers.</p>
+<h2>What to count</h2>
+<ol><li><strong>Every percentage fee.</strong> Some sites charge one fee for the sale and another for taking the payment. Add the percentages together.</li>
+<li><strong>Every fixed fee.</strong> A charge for each order, a listing fee, a payment charge of a few pence. Add them together too.</li>
+<li><strong>Postage.</strong> If you pay it out of the price, put it in the postage box. If the buyer pays it separately and the site charges its fee on the postage as well, add the postage to the selling price and keep it in the postage box, so the fee on it is counted.</li>
+<li><strong>The item.</strong> What it cost you to buy, or the materials if you made it. Your time is not in this sum: put what you want for it in the profit box.</li></ol>
+<h2>What the answer is, and is not</h2>
+<p>It is the arithmetic for one sale. It leaves out tax of every kind, returns, and items that never sell. It does not tell you what buyers will pay. If the price needed is well above what similar items sell for, the item is costing too much to buy or to post for that site.</p>
+<h2>Keeping track of every item</h2>
+<p>One sale is quick to check here. Fifty items across two or three sites is where the picture gets lost. The <a href="../tools/reseller-tracker.html">Reseller's Stock and Profit Tracker</a> keeps your own list of sites and fees, works out the profit on every item after fees and postage, and shows which site pays best. If you price by a percentage of your costs, the <a href="markup-margin-calculator.html">markup and margin calculator</a> shows the difference between markup and margin.</p>
+<p class="small">Built with AI and tested with the worked figures on this page. A planning guide, not tax, legal or accounting advice. Last checked 30 November 2026.</p>
+<script>
+function sellKeep(price,cost,post,feePct,fixed,target){var f=feePct/100;if(!(f>=0&&f<1))return null;
+var fees=price*f+fixed,keep=price-fees-post-cost,base=cost+post+fixed;
+return{fees:fees,keep:keep,share:price>0?keep/price:null,need:Math.ceil((base+target)/(1-f)*100-1e-7)/100,even:Math.ceil(base/(1-f)*100-1e-7)/100};}
+(function(){if(typeof document==='undefined')return;
+function n(id){var v=parseFloat(document.getElementById(id).value);return isFinite(v)&&v>0?v:0}
+function gbp(x){return (x<0?'-':'')+'\u00a3'+Math.abs(x).toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function go(){var r=sellKeep(n('sp'),n('sc'),n('ss'),n('sf'),n('sx'),n('st')),res=document.getElementById('res'),how=document.getElementById('how'),res2=document.getElementById('res2'),how2=document.getElementById('how2');
+if(!r){res.textContent='Check the fee';how.textContent='The percentage fee must be under 100%.';res2.textContent='';how2.textContent='';return;}
+if(!(n('sp')>0)){res.textContent='Enter a price';how.textContent='Type the price you sell at.';}
+else{res.textContent=gbp(r.keep);
+how.textContent='Fees come to '+gbp(r.fees)+'. After fees, '+gbp(n('ss'))+' of postage and '+gbp(n('sc'))+' for the item, '+(r.keep<0?'this sale loses '+gbp(-r.keep)+'.':'you keep '+gbp(r.keep)+', which is '+(r.share*100).toFixed(1)+'% of the price.');}
+res2.textContent=gbp(r.need);
+how2.textContent='At '+gbp(r.need)+' you clear '+gbp(n('st'))+' after fees, postage and the cost of the item. To break even the price has to be '+gbp(r.even)+'.';}
+['sp','sc','ss','sf','sx','st'].forEach(function(i){document.getElementById(i).addEventListener('input',go)});go();})();
+if(typeof module!=='undefined')module.exports={sellKeep:sellKeep};
+</script></main>
+<footer><div class="wrap"><p>Wrensum. Spreadsheet tools for UK sole traders and small firms.</p>
+<p>Wrensum is a trading name of Adam Turner, sole trader, 138 Eden Vale Road, Westbury, Wiltshire, BA13 3QF. hello@wrensum.com</p>
+<p><a href="../terms.html">Refunds and terms</a></p>
+<p>These tools are built with AI and each one is tested with worked figures before release. They are planning and record-keeping aids, not accounting, legal or tax advice.</p></div></footer>
+</body></html>
