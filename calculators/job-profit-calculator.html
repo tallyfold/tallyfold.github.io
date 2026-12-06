@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Profit Calculator: Did That Job Make Money? | Wrensum</title>
+<meta name="description" content="Free job profit calculator. Type the price, your hours and the job&#x27;s costs to see the profit, the margin, what the job paid you per hour, and what running over on hours cost you.">
+<link rel="canonical" href="https://wrensum.com/calculators/job-profit-calculator.html">
+<meta property="og:site_name" content="Wrensum">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Job Profit Calculator: Did That Job Make Money?">
+<meta property="og:description" content="Free job profit calculator. Type the price, your hours and the job&#x27;s costs to see the profit, the margin, what the job paid you per hour, and what running over on hours cost you.">
+<meta property="og:url" content="https://wrensum.com/calculators/job-profit-calculator.html">
+<meta property="og:locale" content="en_GB">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Wrensum", "item": "https://wrensum.com/"}, {"@type": "ListItem", "position": 2, "name": "Free calculators", "item": "https://wrensum.com/#free"}, {"@type": "ListItem", "position": 3, "name": "Job Profit Calculator: Did That Job Make Money?"}]}</script>
+<link rel="stylesheet" href="../styles.css"></head><body>
+<header class="site"><div class="wrap"><a class="brand" href="../index.html">Wrensum</a>
+<nav><a href="../index.html#tools">Tools</a><a href="../index.html#free">Free calculators</a></nav></div></header>
+<main class="wrap"><section class="hero"><h1>Job profit calculator</h1>
+<p class="lead">Did that job make money? Type what you charged, the hours it took and what it cost you, and see the profit, the margin and what the job really paid you for each hour you put in.</p></section>
+<div class="panel">
+<label for="jp">Price you charged for the job (&pound;)</label><input id="jp" type="number" min="0" step="50" value="2400" inputmode="decimal">
+<label for="jh">Hours you worked on it</label><input id="jh" type="number" min="0" step="1" value="40" inputmode="decimal">
+<label for="jr">What you count your own time at (&pound; an hour)</label><input id="jr" type="number" min="0" step="1" value="25" inputmode="decimal">
+<label for="jw">Paid help: wages or subcontractors (&pound;)</label><input id="jw" type="number" min="0" step="10" value="300" inputmode="decimal">
+<label for="jm">Materials (&pound;)</label><input id="jm" type="number" min="0" step="10" value="650" inputmode="decimal">
+<label for="jo">Other costs of the job: hire, travel, parking, tip fees (&pound;)</label><input id="jo" type="number" min="0" step="10" value="110" inputmode="decimal">
+<label for="jv">Overhead to add (% of the costs above)</label><input id="jv" type="number" min="0" step="1" value="15" inputmode="decimal">
+<label for="jq">Hours you allowed when you priced it (leave empty if you did not)</label><input id="jq" type="number" min="0" step="1" value="32" inputmode="decimal">
+<p class="small" style="margin-top:18px">What the job made, after your own time is counted</p><p class="result" id="res">&pound;31.00 profit</p><p class="small" id="how"></p>
+<p class="small" style="margin-top:18px">What the job paid you for each hour</p><p class="result" id="res2">&pound;25.78 an hour</p><p class="small" id="how2"></p></div>
+<h2>The worked example</h2>
+<p>You charged &pound;2,400.00 for a job. It took 40 of your own hours, which you count at &pound;25.00 an hour: &pound;1,000.00. You paid &pound;300.00 for help, &pound;650.00 for materials and &pound;110.00 for hire and travel. That is &pound;2,060.00 of direct cost. Overhead at 15% adds &pound;309.00, so the job cost &pound;2,369.00 to do.</p>
+<p>The profit is &pound;31.00, a margin of 1.3% on the price. Put another way: once the help, the materials, the other costs and the overhead are paid, &pound;1,031.00 is left for your 40 hours, which is &pound;25.78 an hour.</p>
+<p>You had allowed 32 hours when you priced it. At 32 hours the job would have made &pound;261.00. The 8 extra hours cost &pound;230.00 of that.</p>
+<h2>The same job at different hours</h2>
+<p>The table keeps everything in the example the same and changes only the hours the job took.</p>
+<table><tr><th>Hours it took</th><th>Profit or loss</th><th>Margin on the price</th><th>Paid per hour</th></tr>
+<tr><td>32</td><td>&pound;261.00</td><td>10.9%</td><td>&pound;33.16</td></tr><tr><td>36</td><td>&pound;146.00</td><td>6.1%</td><td>&pound;29.06</td></tr>
+<tr><td>40</td><td>&pound;31.00</td><td>1.3%</td><td>&pound;25.78</td></tr><tr><td>44</td><td style="white-space:nowrap">&minus;&pound;84.00</td><td>&minus;3.5%</td><td>&pound;23.09</td></tr>
+<tr><td>48</td><td style="white-space:nowrap">&minus;&pound;199.00</td><td>&minus;8.3%</td><td>&pound;20.85</td></tr></table>
+<p class="small">Each extra hour costs &pound;28.75 here: &pound;25.00 for the hour and 15% overhead on top.</p>
+<h2>How it is worked out</h2>
+<ol><li>Direct cost is your hours times your rate, plus paid help, materials and other costs.</li>
+<li>Overhead is added as a percentage of the direct cost. It stands for the running costs no single job pays for, such as a van, insurance, tools and a phone. Set it to 0 if your figures already include them.</li>
+<li>Profit is the price less the direct cost and the overhead. Margin is the profit as a percentage of the price.</li>
+<li>Paid per hour is the price less everything except your own time, divided by your hours.</li></ol>
+<h2>What to type</h2>
+<ol><li><strong>The price.</strong> What the customer paid you for the job, with any extras you charged for.</li>
+<li><strong>Your hours.</strong> All of them: the visit to price it, fetching materials, travel and going back to put something right. Hours left out make a job look better than it was.</li>
+<li><strong>What you count your time at.</strong> The hourly rate you need the business to pay you. If you would rather see what is left before your own time, type 0: the profit figure is then everything the job left for you.</li>
+<li><strong>Hours you allowed.</strong> If you priced the job on a number of hours, type it to see what running over, or finishing early, did to the profit. Leave it empty if you did not.</li></ol>
+<h2>What the answer is, and is not</h2>
+<p>It is one job on the figures you type. A single job that ran over tells you little; the same shortfall on job after job means your prices allow too few hours, or count them too cheaply. It leaves out tax of every kind, and it is not the profit figure in your accounts, which does not count your own time as a cost.</p>
+<h2>Costing every job, before and after</h2>
+<p>The <a href="../tools/job-costing-calculator.html">Job Costing Calculator</a> (&pound;8) is an Excel file that does this line by line: labour, materials and other costs on one sheet, a suggested price from the margin you want, the profit on the price you are actually charging, and a log of the profit on every job you finish.</p>
+<p>To price a job before you take it on, use the <a href="markup-margin-calculator.html">markup and margin calculator</a>. To work out what an hour of your time should be counted at, use the <a href="day-rate-calculator.html">day rate calculator</a>.</p>
+<p class="small">Built with AI and tested with the worked figures on this page. A planning guide, not tax, legal or accounting advice. Last checked 6 December 2026.</p>
+<script>
+function jobProfit(price,hours,rate,help,mats,other,ohPct,quoted){
+function r2(x){var s=x<0?-1:1;return s*Math.round(Math.round(Math.abs(x)*10000)/100)/100}
+var out=help+mats+other,direct=hours*rate+out,oh=r2(direct*ohPct/100),total=r2(direct+oh),profit=r2(price-total),left=r2(price-out-oh);
+var r={labour:r2(hours*rate),out:r2(out),direct:r2(direct),overhead:oh,total:total,profit:profit,margin:price>0?profit/price*100:null,left:left,perHour:hours>0?r2(left/hours):null,planned:null,slip:null};
+if(quoted>0&&quoted!==hours){var qd=quoted*rate+out;r.planned=r2(price-r2(qd+r2(qd*ohPct/100)));r.slip=r2(r.planned-profit);}
+return r;}
+(function(){if(typeof document==='undefined')return;
+function n(id){var v=parseFloat(document.getElementById(id).value);return isFinite(v)&&v>0?v:0}
+function gbp(x){return (x<0?'-':'')+'\u00a3'+Math.abs(x).toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function h(x){return x.toLocaleString('en-GB',{maximumFractionDigits:2})+(x===1?' hour':' hours')}
+function pc(x){return (Math.round(Math.abs(x)*10)/10).toLocaleString('en-GB')+'%'}
+function go(){var price=n('jp'),hours=n('jh'),rate=n('jr'),q=n('jq'),r=jobProfit(price,hours,rate,n('jw'),n('jm'),n('jo'),n('jv'),q),res=document.getElementById('res'),how=document.getElementById('how'),res2=document.getElementById('res2'),how2=document.getElementById('how2');
+if(!(price>0)){res.textContent='Enter the price';how.textContent='Type what you charged for the job. It has to be more than nothing.';res2.textContent='';how2.textContent='';return;}
+res.textContent=r.profit>0?gbp(r.profit)+' profit':r.profit<0?gbp(-r.profit)+' loss':'Broke even';
+how.textContent='The job cost '+gbp(r.total)+' to do: '+(hours>0?gbp(r.labour)+' for your '+h(hours)+', ':'')+gbp(r.out)+' of help, materials and other costs, and '+gbp(r.overhead)+' of overhead. '+(r.profit>0?'That leaves '+gbp(r.profit)+', a margin of '+pc(r.margin)+' on the price.':r.profit<0?'That is '+gbp(-r.profit)+' more than you charged: '+pc(r.margin)+' of the price.':'That is exactly what you charged.');
+if(!(hours>0)){res2.textContent='No hours typed';how2.textContent='Type the hours you worked on the job to see what it paid you for each one.';return;}
+res2.textContent=gbp(r.perHour)+' an hour';
+var t='After the help, materials, other costs and overhead, '+(r.left>=0?gbp(r.left)+' is left for your '+h(hours)+'.':'the job is '+gbp(-r.left)+' short before your own time is counted at all.')+(rate>0?' You count your time at '+gbp(rate)+' an hour.':'');
+if(r.slip!==null){var d=Math.abs(hours-q);t+=' You allowed '+h(q)+' and it took '+h(hours)+'. '+(r.slip>0?'The '+h(d).replace(/ hours?$/,'')+' extra '+(d===1?'hour':'hours')+' cost '+gbp(r.slip)+': at '+h(q)+' the job would have made '+gbp(r.planned)+'.':'Finishing '+h(d)+' early added '+gbp(-r.slip)+' to what the job made.');}
+how2.textContent=t;}
+['jp','jh','jr','jw','jm','jo','jv','jq'].forEach(function(i){var e=document.getElementById(i);e.addEventListener('input',go);e.addEventListener('change',go)});go();})();
+if(typeof module!=='undefined')module.exports={jobProfit:jobProfit};
+</script></main>
+<footer><div class="wrap"><p>Wrensum. Spreadsheet tools for UK sole traders and small firms.</p>
+<p>Wrensum is a trading name of Adam Turner, sole trader, 138 Eden Vale Road, Westbury, Wiltshire, BA13 3QF. hello@wrensum.com</p>
+<p><a href="../terms.html">Refunds and terms</a></p>
+<p>These tools are built with AI and each one is tested with worked figures before release. They are planning and record-keeping aids, not accounting, legal or tax advice.</p></div></footer>
+</body></html>

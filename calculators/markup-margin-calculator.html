@@ -34,6 +34,7 @@
 <p>Overhead is the running cost you carry on every job, such as a van, insurance, tools and phone. Set it to 0 if your cost figure already includes it.</p>
 <h2>Cost a whole job line by line</h2>
 <p>The <a href="../tools/job-costing-calculator.html">Job Costing Calculator</a> uses the same sums on a full job: separate lines for labour, materials and other costs, the price you are actually charging compared with the suggested one, and a log of profit across every job you finish.</p>
+<p>To look back at a job you have finished and see what it paid you per hour, use the <a href="job-profit-calculator.html">job profit calculator</a>.</p>
 <p class="small">Built with AI and tested with the worked figures on this page. Prices here are before VAT. A pricing guide, not accounting advice. Last checked 2 December 2026.</p>
 <script>
 function price(cost,ohPct,mgPct){var total=cost*(1+ohPct/100);if(mgPct>=100)return null;var p=total/(1-mgPct/100),profit=p-total;return{total:total,price:p,profit:profit,markup:total>0?profit/total*100:0};}
