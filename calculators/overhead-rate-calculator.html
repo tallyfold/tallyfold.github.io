@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Overhead Rate Calculator: What Percentage to Add to a Job for Overheads | Wrensum</title>
+<meta name="description" content="Free overhead rate calculator. Type a year&#x27;s running costs and a year&#x27;s job costs to see the percentage to add to each job for overheads, and the same overheads per chargeable hour.">
+<link rel="canonical" href="https://wrensum.com/calculators/overhead-rate-calculator.html">
+<meta property="og:site_name" content="Wrensum">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Overhead Rate Calculator: What Percentage to Add to a Job for Overheads">
+<meta property="og:description" content="Free overhead rate calculator. Type a year&#x27;s running costs and a year&#x27;s job costs to see the percentage to add to each job for overheads, and the same overheads per chargeable hour.">
+<meta property="og:url" content="https://wrensum.com/calculators/overhead-rate-calculator.html">
+<meta property="og:locale" content="en_GB">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Wrensum", "item": "https://wrensum.com/"}, {"@type": "ListItem", "position": 2, "name": "Free calculators", "item": "https://wrensum.com/#free"}, {"@type": "ListItem", "position": 3, "name": "Overhead Rate Calculator: What Percentage to Add to a Job for Overheads"}]}</script>
+<link rel="stylesheet" href="../styles.css"></head><body>
+<header class="site"><div class="wrap"><a class="brand" href="../index.html">Wrensum</a>
+<nav><a href="../index.html#tools">Tools</a><a href="../index.html#free">Free calculators</a></nav></div></header>
+<main class="wrap"><section class="hero"><h1>Overhead rate calculator</h1>
+<p class="lead">What percentage should you add to a job for overheads? Type what the business costs to run for a year and what your jobs cost in the same year, and see the percentage to add to each job, and the same overheads as an amount per hour.</p></section>
+<div class="panel">
+<p class="small"><strong>Running costs for a year</strong> (what you pay whether or not you take on any one job)</p>
+<label for="o1">Vehicle: insurance, tax, servicing, finance (&pound;)</label><input id="o1" type="number" min="0" step="50" value="3600" inputmode="decimal">
+<label for="o2">Business insurance (&pound;)</label><input id="o2" type="number" min="0" step="50" value="900" inputmode="decimal">
+<label for="o3">Tools and equipment (&pound;)</label><input id="o3" type="number" min="0" step="50" value="1200" inputmode="decimal">
+<label for="o4">Phone, software and office costs (&pound;)</label><input id="o4" type="number" min="0" step="50" value="720" inputmode="decimal">
+<label for="o5">Premises, storage or workshop (&pound;)</label><input id="o5" type="number" min="0" step="50" value="1500" inputmode="decimal">
+<label for="o6">Everything else: accountant, advertising, bank charges, training (&pound;)</label><input id="o6" type="number" min="0" step="50" value="1080" inputmode="decimal">
+<p class="small" style="margin-top:18px"><strong>Job costs for the same year</strong> (what you pay only because of the jobs)</p>
+<label for="oh">Hours of your own time charged to jobs</label><input id="oh" type="number" min="0" step="10" value="1500" inputmode="decimal">
+<label for="or">What you count your own time at (&pound; an hour)</label><input id="or" type="number" min="0" step="1" value="25" inputmode="decimal">
+<label for="ow">Paid help: wages or subcontractors (&pound;)</label><input id="ow" type="number" min="0" step="100" value="4000" inputmode="decimal">
+<label for="om">Materials (&pound;)</label><input id="om" type="number" min="0" step="100" value="16000" inputmode="decimal">
+<label for="oo">Other costs of the jobs: hire, travel, parking, tip fees (&pound;)</label><input id="oo" type="number" min="0" step="100" value="2500" inputmode="decimal">
+<p class="small" style="margin-top:18px">Overhead to add to each job</p><p class="result" id="res">15% of the job's costs</p><p class="small" id="how"></p>
+<p class="small" style="margin-top:18px">The same overheads for each hour you charge</p><p class="result" id="res2">&pound;6.00 an hour</p><p class="small" id="how2"></p></div>
+<h2>The worked example</h2>
+<p>A one-person trade business pays &pound;9,000.00 a year to keep going: &pound;3,600.00 on the van, &pound;900.00 on insurance, &pound;1,200.00 on tools, &pound;720.00 on phone and software, &pound;1,500.00 on a lock-up and &pound;1,080.00 on everything else. None of that belongs to any one job.</p>
+<p>In the same year the jobs themselves cost &pound;60,000.00: 1,500 hours of the owner's time counted at &pound;25.00 an hour (&pound;37,500.00), &pound;4,000.00 of paid help, &pound;16,000.00 of materials and &pound;2,500.00 of hire and travel.</p>
+<p>&pound;9,000.00 divided by &pound;60,000.00 is 15%. So a job with &pound;1,000.00 of costs carries &pound;150.00 of overhead, and one with &pound;2,060.00 carries &pound;309.00. Spread over the hours instead, &pound;9,000.00 divided by 1,500 hours is &pound;6.00 an hour.</p>
+<h2>A quieter year, a busier year</h2>
+<p>The percentage only pays for the overheads if this year brings as much work as the year you measured. The table keeps the overheads at &pound;9,000.00 and the rate at 15%, and changes the year's job costs. Rate needed is the percentage that would cover the overheads in that year.</p>
+<table><tr><th>Job costs</th><th>Rate needed</th><th>15% brings in</th><th>Against &pound;9,000</th></tr>
+<tr><td>&pound;40,000</td><td>22.5%</td><td>&pound;6,000.00</td><td>&pound;3,000.00 short</td></tr><tr><td>&pound;50,000</td><td>18%</td><td>&pound;7,500.00</td><td>&pound;1,500.00 short</td></tr><tr><td>&pound;60,000</td><td>15%</td><td>&pound;9,000.00</td><td>exactly covered</td></tr><tr><td>&pound;70,000</td><td>12.9%</td><td>&pound;10,500.00</td><td>&pound;1,500.00 over</td></tr><tr><td>&pound;80,000</td><td>11.3%</td><td>&pound;12,000.00</td><td>&pound;3,000.00 over</td></tr></table>
+<p class="small">If the year is turning out quieter than the one you measured, the same percentage leaves some of the overheads unpaid. Work the figure out again when your costs or your workload change.</p>
+<h2>How it is worked out</h2>
+<ol><li>Overheads are the six running-cost boxes added together.</li>
+<li>Job costs are your hours times what you count your time at, plus paid help, materials and other costs of the jobs.</li>
+<li>The overhead rate is the overheads divided by the job costs, shown as a percentage to one decimal place.</li>
+<li>The amount per hour is the overheads divided by the hours of your own time charged to jobs.</li></ol>
+<h2>What counts as an overhead</h2>
+<p>Ask of each cost: would I still pay this if that job had never happened? If yes, it is an overhead: the van's insurance, the public liability policy, the phone contract, the accountant. If you only paid it because of the job, it is a cost of that job: the materials, the skip, the day's hire, the fuel to get there, the labourer's wages.</p>
+<p>Put each cost in one place only. A cost typed as an overhead and again as a job cost is charged to your customers twice. Your own pay is not an overhead here: it is counted in the job costs, as your hours.</p>
+<h2>Use one figure or the other, not both</h2>
+<p>The percentage goes on top of a whole job's costs, materials included. The amount per hour goes on top of your hourly figure instead, and suits work that is mostly your own time. Using both charges the overheads twice. If the hourly figure you use already has your business costs in it, as the one from the <a href="day-rate-calculator.html">day rate calculator</a> does, set the overhead percentage to 0 wherever you are asked for it.</p>
+<h2>Where the figures come from</h2>
+<p>Use a full year, so that bills paid once a year are counted: the last twelve months of bank statements, or last year's records. The <a href="../tools/sole-trader-bookkeeping.html">Sole Trader Bookkeeping Workbook</a> (&pound;12) keeps a year's income and expenses with a total for each category, and the <a href="../tools/free-sole-trader-bookkeeping-spreadsheet.html">free bookkeeping spreadsheet</a> is a cut-down sample of it.</p>
+<h2>What the answer is, and is not</h2>
+<p>It is a figure for pricing, from the numbers you type and the year you measured. It is not a category on a tax return and it leaves out tax of every kind. Other trades and firms share overheads out differently, by labour cost alone or by machine time, and a different method gives a different percentage from the same bills.</p>
+<h2>Where the percentage goes next</h2>
+<p>The <a href="../tools/job-costing-calculator.html">Job Costing Calculator</a> (&pound;8) is an Excel file with a box for this percentage. Set it once, list a job's labour, materials and other costs, and it adds the overhead, suggests a price from the margin you want and keeps a log of the profit on every job you finish.</p>
+<p>To price one job from a single cost figure, use the <a href="markup-margin-calculator.html">markup and margin calculator</a>. To look back at a finished job, use the <a href="job-profit-calculator.html">job profit calculator</a>. Both ask for the percentage this page works out.</p>
+<p class="small">Built with AI and tested with the worked figures on this page. A planning guide, not tax, legal or accounting advice. Last checked 8 December 2026.</p>
+<script>
+function overheadRate(lines,hours,rate,help,mats,other){
+function r2(x){return Math.round(Math.round(x*10000)/100)/100}
+var oh=0,i;for(i=0;i<lines.length;i++)oh+=lines[i];oh=r2(oh);
+var labour=r2(hours*rate),direct=r2(labour+help+mats+other),pct=direct>0?Math.round(oh/direct*1000+1e-9)/10:null;
+return{overheads:oh,labour:labour,direct:direct,pct:pct,perHour:hours>0?r2(oh/hours):null,onJob:function(c){return pct===null?null:r2(c*pct/100)}};}
+(function(){if(typeof document==='undefined')return;
+function n(id){var v=parseFloat(document.getElementById(id).value);return isFinite(v)&&v>0?v:0}
+function gbp(x){return '\u00a3'+x.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function h(x){return x.toLocaleString('en-GB',{maximumFractionDigits:2})+(x===1?' hour':' hours')}
+function pc(x){return x.toLocaleString('en-GB',{maximumFractionDigits:1})+'%'}
+var ids=['o1','o2','o3','o4','o5','o6','oh','or','ow','om','oo'];
+function go(){var hours=n('oh'),r=overheadRate([n('o1'),n('o2'),n('o3'),n('o4'),n('o5'),n('o6')],hours,n('or'),n('ow'),n('om'),n('oo')),res=document.getElementById('res'),how=document.getElementById('how'),res2=document.getElementById('res2'),how2=document.getElementById('how2');
+if(!(r.direct>0)){res.textContent='Enter the job costs';how.textContent='Type what your jobs cost in the year: your own hours and what you count them at, paid help, materials or other costs. The percentage is the overheads set against that total.';}
+else if(!(r.overheads>0)){res.textContent='0% of the job\u2019s costs';how.textContent='No running costs are typed, so there is nothing to add. Type what the business costs to run for a year in the boxes above.';}
+else{res.textContent=pc(r.pct)+' of the job\u2019s costs';
+how.textContent='Running costs of '+gbp(r.overheads)+' a year, set against '+gbp(r.direct)+' of job costs'+(r.labour>0?' ('+gbp(r.labour)+' of that is your own '+h(hours)+')':'')+'. A job with '+gbp(1000)+' of costs carries '+gbp(r.onJob(1000))+' of overhead.'+(r.pct>100?' The running costs are more than the job costs typed: check that both are for a full year.':'');}
+if(!(hours>0)){res2.textContent='No hours typed';how2.textContent='Type the hours of your own time charged to jobs in the year to see the overheads for each one.';return;}
+res2.textContent=gbp(r.perHour)+' an hour';
+how2.textContent=gbp(r.overheads)+' divided by '+h(hours)+'. Add this to your hourly figure, or add the percentage to each job. Not both.';}
+ids.forEach(function(i){var e=document.getElementById(i);e.addEventListener('input',go);e.addEventListener('change',go)});go();})();
+if(typeof module!=='undefined')module.exports={overheadRate:overheadRate};
+</script></main>
+<footer><div class="wrap"><p>Wrensum. Spreadsheet tools for UK sole traders and small firms.</p>
+<p>Wrensum is a trading name of Adam Turner, sole trader, 138 Eden Vale Road, Westbury, Wiltshire, BA13 3QF. hello@wrensum.com</p>
+<p><a href="../terms.html">Refunds and terms</a></p>
+<p>These tools are built with AI and each one is tested with worked figures before release. They are planning and record-keeping aids, not accounting, legal or tax advice.</p></div></footer>
+</body></html>
