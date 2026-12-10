@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Profit and Loss Calculator for the Self-Employed: A Simple Statement From Your Figures | Wrensum</title>
+<meta name="description" content="Free profit and loss calculator for sole traders and small firms. Type your sales and costs for a month, quarter or year to see gross profit, net profit and a simple statement you can print.">
+<link rel="canonical" href="https://wrensum.com/calculators/profit-and-loss-calculator.html">
+<meta property="og:site_name" content="Wrensum">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Profit and Loss Calculator for the Self-Employed: A Simple Statement From Your Figures">
+<meta property="og:description" content="Free profit and loss calculator for sole traders and small firms. Type your sales and costs for a month, quarter or year to see gross profit, net profit and a simple statement you can print.">
+<meta property="og:url" content="https://wrensum.com/calculators/profit-and-loss-calculator.html">
+<meta property="og:locale" content="en_GB">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Wrensum", "item": "https://wrensum.com/"}, {"@type": "ListItem", "position": 2, "name": "Free calculators", "item": "https://wrensum.com/#free"}, {"@type": "ListItem", "position": 3, "name": "Profit and Loss Calculator for the Self-Employed: A Simple Statement From Your Figures"}]}</script>
+<link rel="stylesheet" href="../styles.css"></head><body>
+<header class="site"><div class="wrap"><a class="brand" href="../index.html">Wrensum</a>
+<nav><a href="../index.html#tools">Tools</a><a href="../index.html#free">Free calculators</a></nav></div></header>
+<main class="wrap"><style>td.num,th.num{text-align:right;white-space:nowrap}#stmt h3{margin:0 0 4px}#stmt td,#stmt th{padding:8px 7px;font-size:.93rem}#stmt .small{margin:4px 0 10px}
+@media print{header.site,footer,main>*:not(#stmt),#stmt .noprint{display:none}#stmt{border:0;padding:0;margin:0}body{background:#fff}}</style>
+<section class="hero"><h1>Profit and loss calculator</h1>
+<p class="lead">For the self-employed and small firms. Type what came in and what went out over a month, a quarter or a year, and see your own figures laid out as a simple profit and loss statement: gross profit, net profit and where each pound of income went.</p></section>
+<div class="panel">
+<p class="small"><strong>Income for the period</strong></p>
+<label for="ps">Sales: what customers paid you, or what you invoiced (&pound;)</label><input id="ps" type="number" min="0" step="100" value="48000" inputmode="decimal">
+<label for="po">Other business income (&pound;)</label><input id="po" type="number" min="0" step="50" value="500" inputmode="decimal">
+<p class="small" style="margin-top:18px"><strong>Cost of sales</strong> (what you paid only because of the work you sold)</p>
+<label for="pc1">Materials, stock and goods bought to sell or to use on jobs (&pound;)</label><input id="pc1" type="number" min="0" step="100" value="11200" inputmode="decimal">
+<label for="pc2">Subcontractors and help paid for by the job (&pound;)</label><input id="pc2" type="number" min="0" step="100" value="3300" inputmode="decimal">
+<p class="small" style="margin-top:18px"><strong>Running costs</strong> (what the business costs to keep going, whatever work comes in)</p>
+<label for="pr1">Vehicle and travel: fuel, insurance, servicing, fares (&pound;)</label><input id="pr1" type="number" min="0" step="50" value="3600" inputmode="decimal">
+<label for="pr2">Premises: rent, rates, power, storage (&pound;)</label><input id="pr2" type="number" min="0" step="50" value="1500" inputmode="decimal">
+<label for="pr3">Business insurance (&pound;)</label><input id="pr3" type="number" min="0" step="50" value="900" inputmode="decimal">
+<label for="pr4">Phone, software and office costs (&pound;)</label><input id="pr4" type="number" min="0" step="50" value="720" inputmode="decimal">
+<label for="pr5">Advertising and website (&pound;)</label><input id="pr5" type="number" min="0" step="50" value="480" inputmode="decimal">
+<label for="pr6">Accountant, legal and other fees (&pound;)</label><input id="pr6" type="number" min="0" step="50" value="600" inputmode="decimal">
+<label for="pr7">Bank charges and interest (&pound;)</label><input id="pr7" type="number" min="0" step="50" value="180" inputmode="decimal">
+<label for="pr8">Wages for staff (not your own pay) (&pound;)</label><input id="pr8" type="number" min="0" step="50" value="0" inputmode="decimal">
+<label for="pr9">Other running costs (&pound;)</label><input id="pr9" type="number" min="0" step="50" value="1020" inputmode="decimal">
+<label for="pm">Months the figures cover</label><input id="pm" type="number" min="1" step="1" value="12" inputmode="decimal">
+<p class="small" style="margin-top:18px" id="reslab">Net profit for the period</p><p class="result" id="res">&pound;25,000.00</p><p class="small" id="how"></p></div>
+<h2>Your figures as a profit and loss statement</h2>
+<p>The statement below is written from the boxes above and changes as you type. Lines left at nothing are not shown. Share is each figure as a percentage of total income.</p>
+<div class="panel" id="stmt">
+<div class="noprint"><label for="pn">Name to print at the top (optional)</label><input id="pn" type="text" maxlength="80" autocomplete="off">
+<label for="pp">Period to print under it (optional)</label><input id="pp" type="text" maxlength="80" autocomplete="off" placeholder="for example: January to December 2026">
+<p style="margin:16px 0"><button class="btn" type="button" id="pb">Print the statement</button></p></div>
+<h3 id="sn">Profit and loss statement</h3><p class="small" id="sp">For a period of 12 months</p>
+<table>
+<tr><th>Income</th><th class="num">Amount</th><th class="num">Share</th></tr>
+<tr id="w_ps"><td>Sales</td><td class="num" id="t_ps">&pound;48,000.00</td><td class="num" id="q_ps">99.0%</td></tr>
+<tr id="w_po"><td>Other business income</td><td class="num" id="t_po">&pound;500.00</td><td class="num" id="q_po">1.0%</td></tr>
+<tr id="w_ti"><td><strong>Total income</strong></td><td class="num" id="t_ti"><strong>&pound;48,500.00</strong></td><td class="num" id="q_ti">100.0%</td></tr>
+<tr><th colspan="3">Cost of sales</th></tr>
+<tr id="w_pc1"><td>Materials and goods</td><td class="num" id="t_pc1">&pound;11,200.00</td><td class="num" id="q_pc1">23.1%</td></tr>
+<tr id="w_pc2"><td>Subcontractors and direct help</td><td class="num" id="t_pc2">&pound;3,300.00</td><td class="num" id="q_pc2">6.8%</td></tr>
+<tr id="w_tc"><td><strong>Total cost of sales</strong></td><td class="num" id="t_tc"><strong>&pound;14,500.00</strong></td><td class="num" id="q_tc">29.9%</td></tr>
+<tr id="w_gp"><td><strong>Gross profit</strong></td><td class="num" id="t_gp"><strong>&pound;34,000.00</strong></td><td class="num" id="q_gp">70.1%</td></tr>
+<tr><th colspan="3">Running costs</th></tr>
+<tr id="w_pr1"><td>Vehicle and travel</td><td class="num" id="t_pr1">&pound;3,600.00</td><td class="num" id="q_pr1">7.4%</td></tr>
+<tr id="w_pr2"><td>Premises</td><td class="num" id="t_pr2">&pound;1,500.00</td><td class="num" id="q_pr2">3.1%</td></tr>
+<tr id="w_pr3"><td>Insurance</td><td class="num" id="t_pr3">&pound;900.00</td><td class="num" id="q_pr3">1.9%</td></tr>
+<tr id="w_pr4"><td>Phone, software and office</td><td class="num" id="t_pr4">&pound;720.00</td><td class="num" id="q_pr4">1.5%</td></tr>
+<tr id="w_pr5"><td>Advertising and website</td><td class="num" id="t_pr5">&pound;480.00</td><td class="num" id="q_pr5">1.0%</td></tr>
+<tr id="w_pr6"><td>Professional fees</td><td class="num" id="t_pr6">&pound;600.00</td><td class="num" id="q_pr6">1.2%</td></tr>
+<tr id="w_pr7"><td>Bank charges and interest</td><td class="num" id="t_pr7">&pound;180.00</td><td class="num" id="q_pr7">0.4%</td></tr>
+<tr id="w_pr8" style="display:none"><td>Staff wages</td><td class="num" id="t_pr8">&pound;0.00</td><td class="num" id="q_pr8">0.0%</td></tr>
+<tr id="w_pr9"><td>Other running costs</td><td class="num" id="t_pr9">&pound;1,020.00</td><td class="num" id="q_pr9">2.1%</td></tr>
+<tr id="w_tr"><td><strong>Total running costs</strong></td><td class="num" id="t_tr"><strong>&pound;9,000.00</strong></td><td class="num" id="q_tr">18.6%</td></tr>
+<tr id="w_np"><td><strong>Net profit, before tax and before your own pay</strong></td><td class="num" id="t_np"><strong>&pound;25,000.00</strong></td><td class="num" id="q_np">51.5%</td></tr>
+</table>
+<p class="small">Figures as typed into the free calculator at wrensum.com. A simple summary of income and costs: not accounts prepared or checked by an accountant, and not a tax return.</p></div>
+<h2>The worked example</h2>
+<p>The figures the page opens with are made up, for a one-person trade business over a year. &pound;48,000.00 of sales and &pound;500.00 of other income make &pound;48,500.00 of income.</p>
+<p>The work itself cost &pound;14,500.00: &pound;11,200.00 of materials and &pound;3,300.00 for a subcontractor. Income less the cost of sales is the gross profit, &pound;34,000.00, which is 70.1% of income.</p>
+<p>Running the business cost &pound;9,000.00: &pound;3,600.00 on the van, &pound;1,500.00 on a lock-up, &pound;900.00 on insurance, &pound;720.00 on phone and software, &pound;480.00 on advertising, &pound;600.00 on fees, &pound;180.00 on bank charges and &pound;1,020.00 on everything else. Gross profit less the running costs is the net profit, &pound;25,000.00, which is 51.5% of income and &pound;2,083.33 a month on average.</p>
+<p>They are example figures to show the sums. They are not typical figures for any trade and not a target.</p>
+<h2>How it is worked out</h2>
+<ol><li>Total income is sales plus other business income.</li>
+<li>Gross profit is total income less the cost of sales.</li>
+<li>Net profit is gross profit less the running costs. If the costs are more than the income, the page shows a net loss.</li>
+<li>Share of income is each figure divided by total income, shown as a percentage to one decimal place. Because each is rounded on its own, the shares can add up to a tenth more or less than 100%.</li>
+<li>The monthly average is the net profit divided by the months the figures cover.</li></ol>
+<h2>Gross profit and net profit</h2>
+<p>Gross profit shows what the work leaves after the costs that rise and fall with it. If it is thin, the prices or the cost of each job are the place to look. Net profit shows what is left after the business has also paid to keep going. If gross profit is healthy and net profit is not, the running costs are the place to look.</p>
+<h2>What goes where</h2>
+<p>Ask of each cost: did I pay this only because of work I sold? Materials, stock and a subcontractor for one job are costs of sales. A cost you would have paid anyway, such as insurance or a phone contract, is a running cost. Some costs could sit in either, such as fuel. Moving a cost between the two changes the gross profit and leaves the net profit the same, so pick one place, type it once, and keep to it from one period to the next so that the periods can be compared.</p>
+<h2>What is left out</h2>
+<ul><li><strong>Your own pay.</strong> What you take out of the business for yourself is not typed as a cost here. The net profit is what the business made for you before you took any of it.</li>
+<li><strong>Tax of every kind.</strong> The page does no tax sum, and the net profit it shows is before tax.</li>
+<li><strong>Money that is not income.</strong> A loan received, or your own money paid in, is not typed as sales.</li>
+<li><strong>Anything special for big purchases.</strong> If you type the whole price of a van or a machine as a cost, the profit for that period falls by all of it.</li></ul>
+<h2>What the statement is, and is not</h2>
+<p>It is your own figures added up under plain headings chosen for this page. The headings are not the boxes of a tax return, and a tax return has its own rules about what counts as a cost, which this page does not apply. It is not a set of accounts prepared by an accountant. If a lender, a landlord or anyone else has asked you for accounts, ask them what they will accept before you send this.</p>
+<h2>Where the figures come from</h2>
+<p>The answer is only as good as the records behind it. The <a href="../tools/free-sole-trader-bookkeeping-spreadsheet.html">free bookkeeping spreadsheet</a> is a simple Excel log of income and expenses with a total for each category. The <a href="../tools/sole-trader-bookkeeping.html">Sole Trader Bookkeeping Workbook</a> (&pound;12) keeps a UK tax year of income and expenses, and the <a href="../tools/small-business-bookkeeping.html">Small Business Bookkeeping Workbook</a> (&pound;12) adds them up into a profit and loss by category, month and quarter, with your own categories.</p>
+<p>To see how many sales cover your costs, use the <a href="break-even-calculator.html">break-even calculator</a>. To turn a year of running costs into a percentage to add to each job, use the <a href="overhead-rate-calculator.html">overhead rate calculator</a>.</p>
+<p class="small">Built with AI and tested with the worked figures on this page. A summary of the figures you type, not tax, legal or accounting advice. Last checked 10 December 2026.</p>
+<script>
+function profitLoss(sales,other,cos,run,months){
+function r2(x){return Math.round(Math.round(x*10000)/100)/100}
+function sum(a){var t=0,i;for(i=0;i<a.length;i++)t+=a[i];return r2(t)}
+var income=r2(sales+other),tc=sum(cos),gross=r2(income-tc),tr=sum(run),net=r2(gross-tr);
+function share(x){return income>0?Math.round(x/income*1000+1e-9)/10:null}
+return{income:income,cos:tc,gross:gross,run:tr,net:net,grossShare:share(gross),netShare:share(net),share:share,perMonth:months>0?r2(net/months):null};}
+(function(){if(typeof document==='undefined')return;
+function $(id){return document.getElementById(id)}
+function n(id){var v=parseFloat($(id).value);return isFinite(v)&&v>0?v:0}
+function gbp(x){return (x<0?'\u2212':'')+'\u00a3'+Math.abs(x).toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function pc(x){return x===null?'':x.toLocaleString('en-GB',{minimumFractionDigits:1,maximumFractionDigits:1})+'%'}
+function mo(x){return x.toLocaleString('en-GB',{maximumFractionDigits:2})+(x===1?' month':' months')}
+var cosIds=['pc1','pc2'],runIds=['pr1','pr2','pr3','pr4','pr5','pr6','pr7','pr8','pr9'],ids=['ps','po','pm'].concat(cosIds,runIds);
+function line(key,v,r,always){$('w_'+key).style.display=(always||v!==0)?'':'none';var t=$('t_'+key);(t.firstElementChild||t).textContent=gbp(v);$('q_'+key).textContent=pc(r.share(v));}
+function go(){var months=n('pm'),cos=cosIds.map(n),run=runIds.map(n),r=profitLoss(n('ps'),n('po'),cos,run,months),res=$('res'),how=$('how'),lab=$('reslab'),i;
+line('ps',n('ps'),r);line('po',n('po'),r);line('ti',r.income,r,1);
+for(i=0;i<cosIds.length;i++)line(cosIds[i],cos[i],r);line('tc',r.cos,r,1);line('gp',r.gross,r,1);
+for(i=0;i<runIds.length;i++)line(runIds[i],run[i],r);line('tr',r.run,r,1);line('np',r.net,r,1);
+$('w_gp').firstElementChild.firstElementChild.textContent=r.gross<0?'Gross loss':'Gross profit';
+$('w_np').firstElementChild.firstElementChild.textContent=(r.net<0?'Net loss':'Net profit')+', before tax and before your own pay';
+$('sn').textContent=$('pn').value.trim()?$('pn').value.trim()+': profit and loss statement':'Profit and loss statement';
+$('sp').textContent=$('pp').value.trim()?$('pp').value.trim():(months>0?'For a period of '+mo(months):'Period not stated');
+if(!(r.income>0)&&!(r.cos>0)&&!(r.run>0)){lab.textContent='Net profit for the period';res.textContent='Enter your figures';how.textContent='Type your sales and your costs for the period in the boxes above.';return;}
+lab.textContent=r.net<0?'Net loss for the period':'Net profit for the period';res.textContent=gbp(Math.abs(r.net));
+var t=(r.income>0?'From '+gbp(r.income)+' of income, ':'With no income typed, ')+gbp(r.cos)+' went on the cost of sales and '+gbp(r.run)+' on running the business, '+(r.net<0?'which is '+gbp(-r.net)+' more than came in.':'leaving '+gbp(r.net)+'.');
+if(r.income>0&&r.net>=0)t+=' That is '+pc(r.netShare)+' of income'+(r.perMonth!==null?', or '+gbp(r.perMonth)+' a month on average over '+mo(months):'')+'.';
+else if(r.perMonth!==null&&r.net<0)t+=' That is '+gbp(-r.perMonth)+' a month on average over '+mo(months)+'.';
+if(r.income>0)t+=' Gross profit is '+gbp(r.gross)+', '+pc(r.grossShare)+' of income.';
+t+=' All before tax and before anything you take out for yourself.';
+if(!(months>0))t+=' Type the months the figures cover to see a monthly average.';
+how.textContent=t;}
+ids.concat(['pn','pp']).forEach(function(i){var e=$(i);e.addEventListener('input',go);e.addEventListener('change',go)});
+$('pb').addEventListener('click',function(){window.print()});go();})();
+if(typeof module!=='undefined')module.exports={profitLoss:profitLoss};
+</script></main>
+<footer><div class="wrap"><p>Wrensum. Spreadsheet tools for UK sole traders and small firms.</p>
+<p>Wrensum is a trading name of Adam Turner, sole trader, 138 Eden Vale Road, Westbury, Wiltshire, BA13 3QF. hello@wrensum.com</p>
+<p><a href="../terms.html">Refunds and terms</a></p>
+<p>These tools are built with AI and each one is tested with worked figures before release. They are planning and record-keeping aids, not accounting, legal or tax advice.</p></div></footer>
+</body></html>
