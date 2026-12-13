@@ -1,32 +1,39 @@
 <!DOCTYPE html>
 <html lang="en-GB"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Late Payment Interest Calculator UK: Statutory Interest and Debt Recovery Costs | Wrensum</title>
-<meta name="description" content="Free UK late payment interest calculator. Work out statutory interest at 8% plus the Bank of England base rate on an unpaid business invoice, plus the fixed debt recovery sum. Not legal advice.">
+<title>Late Payment Calculator UK: Statutory Interest and the Fixed Sum on an Unpaid Invoice | Wrensum</title>
+<meta name="description" content="Free UK late payment calculator. Enter the invoice, the due date and the date paid to see statutory interest at 8% plus the Bank of England base rate and the fixed debt recovery sum. Not legal advice.">
 <link rel="canonical" href="https://wrensum.com/calculators/late-payment-interest-calculator.html">
 <meta property="og:site_name" content="Wrensum">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Late Payment Interest Calculator UK: Statutory Interest and Debt Recovery Costs">
-<meta property="og:description" content="Free UK late payment interest calculator. Work out statutory interest at 8% plus the Bank of England base rate on an unpaid business invoice, plus the fixed debt recovery sum. Not legal advice.">
+<meta property="og:title" content="Late Payment Calculator UK: Statutory Interest and the Fixed Sum on an Unpaid Invoice">
+<meta property="og:description" content="Free UK late payment calculator. Enter the invoice, the due date and the date paid to see statutory interest at 8% plus the Bank of England base rate and the fixed debt recovery sum. Not legal advice.">
 <meta property="og:url" content="https://wrensum.com/calculators/late-payment-interest-calculator.html">
 <meta property="og:locale" content="en_GB">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Wrensum", "item": "https://wrensum.com/"}, {"@type": "ListItem", "position": 2, "name": "Free calculators", "item": "https://wrensum.com/#free"}, {"@type": "ListItem", "position": 3, "name": "Late Payment Interest Calculator UK: Statutory Interest and Debt Recovery Costs"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Wrensum", "item": "https://wrensum.com/"}, {"@type": "ListItem", "position": 2, "name": "Free calculators", "item": "https://wrensum.com/#free"}, {"@type": "ListItem", "position": 3, "name": "Late Payment Calculator UK: Statutory Interest and the Fixed Sum on an Unpaid Invoice"}]}</script>
 <link rel="stylesheet" href="../styles.css"></head><body>
 <header class="site"><div class="wrap"><a class="brand" href="../index.html">Wrensum</a>
 <nav><a href="../index.html#tools">Tools</a><a href="../index.html#free">Free calculators</a></nav></div></header>
-<main class="wrap"><section class="hero"><h1>Late payment interest calculator</h1>
-<p class="lead">Another business has not paid your invoice. Work out the statutory interest and the fixed debt recovery sum you are allowed to charge, using the rules GOV.UK sets out.</p></section>
+<main class="wrap"><section class="hero"><h1>Late payment calculator: statutory interest on an unpaid invoice</h1>
+<p class="lead">Another business has not paid your invoice. Put in the amount and the dates to see the statutory interest and the fixed debt recovery sum you are allowed to charge, using the rules GOV.UK sets out.</p></section>
 <div class="panel">
 <label for="amt">Amount of the unpaid invoice (£)</label><input id="amt" type="number" min="0" step="50" value="2400" inputmode="decimal">
-<label for="base">Bank of England base rate today (%). GOV.UK does not publish this figure, so look it up on the <a href="https://www.bankofengland.co.uk/boeapps/iadb/Repo.asp" rel="nofollow">Bank of England's own page</a> and type it in.</label><input id="base" type="number" min="0" step="0.05" value="4" inputmode="decimal">
-<label for="days">Days the payment is late</label><input id="days" type="number" min="0" step="1" value="30" inputmode="decimal">
-<p class="small" style="margin-top:18px">Interest and debt recovery costs you could add</p><p class="result" id="res">&pound;0.00</p><p class="small" id="how"></p></div>
+<label for="base">Bank of England base rate today (%). GOV.UK does not publish this figure, so look it up on the <a href="https://www.bankofengland.co.uk/boeapps/iadb/Repo.asp" rel="nofollow">Bank of England's own page</a> and type it in. The 4 shown is only an example.</label><input id="base" type="number" min="0" step="0.05" value="4" inputmode="decimal">
+<label for="due">Date the payment was due</label><input id="due" type="date">
+<label for="paid">Date it was paid. Leave this empty if it is still unpaid, and the days are counted up to today.</label><input id="paid" type="date">
+<label for="days">Days the payment is late. Filled in from the two dates, or type the number yourself.</label><input id="days" type="number" min="0" step="1" value="30" inputmode="decimal">
+<p class="small" id="dnote"></p>
+<p class="small" style="margin-top:18px">Interest and debt recovery costs you could add</p><p class="result" id="res">&pound;0.00</p><p class="small" id="how"></p>
+<table id="bd" hidden><tr><th>Line</th><th>Amount</th></tr>
+<tr><td>Unpaid invoice</td><td id="b_amt"></td></tr><tr><td id="b_il">Statutory interest</td><td id="b_int"></td></tr>
+<tr><td>Fixed debt recovery sum</td><td id="b_fix"></td></tr><tr><td><strong>Total with interest and the fixed sum</strong></td><td id="b_tot"></td></tr></table></div>
 <h2>What you are allowed to charge</h2>
 <p>GOV.UK says: &ldquo;The interest you can charge if another business is late paying for goods or a service is &lsquo;statutory interest&rsquo; - this is 8% plus the Bank of England base rate for business to business transactions.&rdquo; It also says you cannot claim statutory interest if a different rate of interest is set in a contract, and that you cannot use a lower rate in a contract with a public authority.</p>
 <p>On top of the interest you can charge a fixed sum for the cost of recovering the payment. GOV.UK sets it by the size of the debt, and says you can only charge it once for each payment:</p>
 <table><tr><th>Amount of debt</th><th>What you can charge</th></tr>
 <tr><td>Up to &pound;999.99</td><td>&pound;40</td></tr><tr><td>&pound;1,000 to &pound;9,999.99</td><td>&pound;70</td></tr><tr><td>&pound;10,000 or more</td><td>&pound;100</td></tr></table>
 <p>GOV.UK adds that a supplier &ldquo;can also claim for reasonable costs each time you try to recover the debt&rdquo;, on top of that fixed sum. It does not put a figure on those, so this calculator leaves them out.</p>
+<p>If you do decide to charge, GOV.UK says: &ldquo;Send a new invoice if you decide to add interest to the money you&rsquo;re owed.&rdquo; The table under the result sets out the lines such an invoice would carry.</p>
 <h2>When a payment counts as late</h2>
 <p>GOV.UK says that if you agree a payment date it &ldquo;must usually be within 30 days for public authorities or 60 days for business transactions&rdquo;, and that a longer period than 60 days can be agreed between businesses but &ldquo;must be fair to both businesses&rdquo;. Where no payment date is agreed, it says the payment is late 30 days after either the customer gets the invoice, or you deliver the goods or provide the service, whichever is later.</p>
 <h2>How the interest is worked out</h2>
@@ -36,6 +43,10 @@
 <li>Multiply by the days the payment is late. Thirty days at 78.9p is &pound;23.67.</li>
 <li>Add the fixed debt recovery sum for the size of the debt. &pound;2,400 falls in the &pound;1,000 to &pound;9,999.99 band, so &pound;70, making &pound;93.67 in all.</li></ol>
 <p>The fixed sum is far larger than a month of interest on an ordinary invoice, which is worth knowing before you spend an afternoon on the arithmetic.</p>
+<h2>How the days are counted, and a note on rounding</h2>
+<p>Give this page two dates and it counts the days after the due date, up to and including the day the money arrived. A payment due on 1 November and paid on 1 December is 30 days late. With no paid date it counts up to today. The pages on GOV.UK do not say how to count the days, so that is this page's own method, and you can type a different number of days over it.</p>
+<p>GOV.UK's worked example rounds the daily figure to the nearest penny before multiplying: &pound;1,000 at a base rate of 0.5% is &pound;85 a year, 23p a day, and &pound;11.50 after 50 days. This page keeps the fraction of a penny and rounds once at the end, which gives &pound;11.64 for the same figures. On an ordinary invoice the two ways differ by pence.</p>
+<p>The page uses one base rate, the one you type, for the whole time the invoice was unpaid. GOV.UK's pages do not say which day's rate to use when the rate has changed in that time, so treat the figure as an estimate where it has.</p>
 <h2>Before you charge it</h2>
 <ul><li>These rules are for business-to-business debts. They are not for money owed by a private customer.</li>
 <li>Check the contract or your own terms first. GOV.UK says you cannot claim statutory interest where a contract sets a different rate of interest.</li>
@@ -43,18 +54,33 @@
 <li>Whatever you decide, write it down: the invoice date, the date it was due, every reminder you sent and what was said.</li></ul>
 <h2>Keeping track of what is owed</h2>
 <p>Working one invoice out by hand is fine. Knowing which of thirty invoices is overdue is not. The <a href="../tools/invoice-template.html">Invoice Template and Tracker</a> (&pound;4) prints the invoice and logs what is owed and what is overdue. Electricians running jobs rather than invoices will want the <a href="../tools/electricians-job-pack.html">Electricians Job Pack</a> (&pound;29), which tracks every job from enquiry to paid and flags what is past your terms.</p>
-<p class="small">Built with AI and tested with the worked figures on this page. The rules and the fixed sums above were read on GOV.UK on 26 November 2026: <a href="https://www.gov.uk/late-commercial-payments-interest-debt-recovery/charging-interest-commercial-debt" rel="nofollow">Interest on late commercial payments</a>, <a href="https://www.gov.uk/late-commercial-payments-interest-debt-recovery/claim-debt-recovery-costs" rel="nofollow">Claim debt recovery costs on late payments</a> and <a href="https://www.gov.uk/late-commercial-payments-interest-debt-recovery" rel="nofollow">When a payment becomes late</a>. This is information, not legal advice, and it is not a statement of what you should do about any particular debt.</p>
+<p class="small">Built with AI and tested with the worked figures on this page. The rules and the fixed sums above were read on GOV.UK on 26 November 2026 and again on 13 December 2026: <a href="https://www.gov.uk/late-commercial-payments-interest-debt-recovery/charging-interest-commercial-debt" rel="nofollow">Interest on late commercial payments</a>, <a href="https://www.gov.uk/late-commercial-payments-interest-debt-recovery/claim-debt-recovery-costs" rel="nofollow">Claim debt recovery costs on late payments</a> and <a href="https://www.gov.uk/late-commercial-payments-interest-debt-recovery" rel="nofollow">When a payment becomes late</a>. This is information, not legal advice, and it is not a statement of what you should do about any particular debt. Last checked 13 December 2026.</p>
 <script>
-function lateInterest(amount,baseRate,days){if(!(amount>0)||!(days>0))return null;var rate=(8+baseRate)/100;var year=amount*rate;var daily=year/365;var interest=daily*days;var fixed=amount<1000?40:(amount<10000?70:100);return{rate:rate*100,year:year,daily:daily,interest:interest,fixed:fixed,total:interest+fixed};}
+function lateInterest(amount,baseRate,days){if(!(amount>0)||!(days>0))return null;var rate=(8+baseRate)/100;var year=amount*rate;var daily=year/365;var interest=Math.round(daily*days*100)/100;var fixed=amount<1000?40:(amount<10000?70:100);return{rate:rate*100,year:year,daily:daily,interest:interest,fixed:fixed,total:Math.round((interest+fixed)*100)/100,owed:Math.round((amount+interest+fixed)*100)/100};}
+function parseDay(v){var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(v||'');if(!m)return null;var y=+m[1],mo=+m[2],d=+m[3];var t=Date.UTC(y,mo-1,d);var c=new Date(t);if(y<1900||c.getUTCFullYear()!==y||c.getUTCMonth()!==mo-1||c.getUTCDate()!==d)return null;return t;}
+function daysLate(due,paid){var a=parseDay(due),b=parseDay(paid);if(a===null||b===null)return null;return Math.round((b-a)/86400000);}
 (function(){if(typeof document==='undefined')return;
 function n(id){var v=parseFloat(document.getElementById(id).value);return isFinite(v)&&v>=0?v:0}
 function gbp(x){return '\u00a3'+x.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2})}
-function go(){var r=lateInterest(n('amt'),n('base'),n('days')),res=document.getElementById('res'),how=document.getElementById('how');
-if(!r){res.textContent='\u00a30.00';how.textContent='Enter an amount and the number of days the payment is late.';return;}
+function el(id){return document.getElementById(id)}
+function today(){var d=new Date();function p(x){return(x<10?'0':'')+x}return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())}
+function nice(v){var t=parseDay(v);return new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}
+function dates(){var due=el('due').value,paid=el('paid').value,note=el('dnote');
+if(!due){note.textContent=paid?'Enter the date the payment was due as well, or type the days late yourself.':'';return;}
+if(parseDay(due)===null||(paid&&parseDay(paid)===null)){note.textContent='One of the dates is not a real date. Check it, or type the days late yourself.';return;}
+var end=paid||today(),d=daysLate(due,end);
+if(d<=0){el('days').value=0;note.textContent=(paid?'It was paid on or before the due date':'The due date has not passed yet')+', so nothing is late and nothing is added.';return;}
+el('days').value=d;note.textContent='Counted from the day after '+nice(due)+' up to '+(paid?nice(end):'today, '+nice(end))+': '+d+(d===1?' day':' days')+' late.';}
+function go(){var days=Math.floor(n('days')),r=lateInterest(n('amt'),n('base'),days),res=el('res'),how=el('how'),bd=el('bd');
+if(!r){res.textContent='\u00a30.00';bd.hidden=true;how.textContent=n('amt')>0?'Nothing is late on these figures, so there is nothing to add.':'Enter the amount of the invoice, then the dates or the number of days the payment is late.';return;}
 res.textContent=gbp(r.total);
-how.textContent='Statutory interest at '+(Math.round(r.rate*100)/100)+'% a year is '+gbp(r.year)+' over a full year, which is '+gbp(r.daily)+' a day and '+gbp(r.interest)+' for the days late. The fixed debt recovery sum for a debt of this size is '+gbp(r.fixed)+'.';}
-['amt','base','days'].forEach(function(i){document.getElementById(i).addEventListener('input',go)});go();})();
-if(typeof module!=='undefined')module.exports={lateInterest:lateInterest};
+how.textContent='Statutory interest at '+(Math.round(r.rate*100)/100)+'% a year is '+gbp(r.year)+' over a full year. For '+days+(days===1?' day':' days')+' late that comes to '+gbp(r.interest)+'. The fixed debt recovery sum for a debt of this size is '+gbp(r.fixed)+'.';
+el('b_amt').textContent=gbp(n('amt'));el('b_il').textContent='Statutory interest, '+days+(days===1?' day':' days')+' at '+(Math.round(r.rate*100)/100)+'% a year';el('b_int').textContent=gbp(r.interest);el('b_fix').textContent=gbp(r.fixed);el('b_tot').textContent=gbp(r.owed);bd.hidden=false;}
+['due','paid'].forEach(function(i){el(i).addEventListener('input',function(){dates();go()})});
+['amt','base'].forEach(function(i){el(i).addEventListener('input',go)});
+el('days').addEventListener('input',function(){if(el('due').value)el('dnote').textContent='Using the number of days you typed, not the dates.';go()});
+dates();go();})();
+if(typeof module!=='undefined')module.exports={lateInterest:lateInterest,daysLate:daysLate,parseDay:parseDay};
 </script></main>
 <footer><div class="wrap"><p>Wrensum. Spreadsheet tools for UK sole traders and small firms.</p>
 <p>Wrensum is a trading name of Adam Turner, sole trader, 138 Eden Vale Road, Westbury, Wiltshire, BA13 3QF. hello@wrensum.com</p>
