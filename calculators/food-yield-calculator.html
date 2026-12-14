@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Food Yield Calculator: Yield Percentage and the Real Cost of a Usable Kilo | Wrensum</title>
+<meta name="description" content="Free food yield calculator. Type the weight as bought, the weight left to use and the price paid to see the yield percentage, the cost of a usable kilo, the cost of a portion and how much to buy.">
+<link rel="canonical" href="https://wrensum.com/calculators/food-yield-calculator.html">
+<meta property="og:site_name" content="Wrensum">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Food Yield Calculator: Yield Percentage and the Real Cost of a Usable Kilo">
+<meta property="og:description" content="Free food yield calculator. Type the weight as bought, the weight left to use and the price paid to see the yield percentage, the cost of a usable kilo, the cost of a portion and how much to buy.">
+<meta property="og:url" content="https://wrensum.com/calculators/food-yield-calculator.html">
+<meta property="og:locale" content="en_GB">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Wrensum", "item": "https://wrensum.com/"}, {"@type": "ListItem", "position": 2, "name": "Free calculators", "item": "https://wrensum.com/#free"}, {"@type": "ListItem", "position": 3, "name": "Food Yield Calculator: Yield Percentage and the Real Cost of a Usable Kilo"}]}</script>
+<link rel="stylesheet" href="../styles.css"></head><body>
+<header class="site"><div class="wrap"><a class="brand" href="../index.html">Wrensum</a>
+<nav><a href="../index.html#tools">Tools</a><a href="../index.html#free">Free calculators</a></nav></div></header>
+<main class="wrap"><section class="hero"><h1>Food yield calculator</h1>
+<p class="lead">What does an ingredient really cost once the peel, bone, trimmings or cooking loss are gone? Type the weight you bought, the weight you were left with and what you paid, and see the yield percentage, the cost of a kilo you can actually use, the cost of a portion and how much to buy.</p></section>
+<div class="panel">
+<label for="yb">Weight as bought (kg)</label><input id="yb" type="number" min="0" step="0.1" value="3" inputmode="decimal">
+<label for="yu">Weight left to use, after trimming, peeling or cooking (kg)</label><input id="yu" type="number" min="0" step="0.1" value="1.8" inputmode="decimal">
+<label for="yp">What you paid for the weight as bought (&pound;)</label><input id="yp" type="number" min="0" step="0.5" value="27" inputmode="decimal">
+<label for="ys">Size of one portion, ready to serve (grams). Leave at 0 to skip.</label><input id="ys" type="number" min="0" step="5" value="150" inputmode="decimal">
+<label for="yn">Portions you need to serve. Leave at 0 to skip.</label><input id="yn" type="number" min="0" step="1" value="40" inputmode="decimal">
+<p class="small" style="margin-top:18px">Yield</p><p class="result" id="res">60%</p><p class="small" id="how"></p>
+<p class="small" style="margin-top:18px">Cost of a kilo you can use</p><p class="result" id="res2">&pound;15.00</p><p class="small" id="how2"></p>
+<p class="small" style="margin-top:18px">Portions</p><p class="result" id="res3">&pound;2.25 a portion</p><p class="small" id="how3"></p></div>
+<h2>What yield means in a kitchen</h2>
+<p>Yield is the part of what you buy that ends up on the plate, written as a percentage of the weight you paid for. A sack of vegetables loses its peel and tops. A joint loses fat, bone and trim, and then loses more weight in the oven. You pay for all of it, so the part you serve has to carry the cost of the part you throw away.</p>
+<p>That is why the price on the invoice is not the price to cost a recipe with. If only 60% of a piece can be served, each kilo served has cost a good deal more than each kilo bought.</p>
+<h2>The worked example</h2>
+<p>These figures are invented to show the sums. A cafe buys a 3 kg joint for &pound;27.00, which is &pound;9.00 a kilo. After trimming and slow cooking, 1.8 kg is left to slice. 1.8 kg divided by 3 kg is a yield of 60%: 1.2 kg has gone.</p>
+<p>&pound;27.00 divided by the 1.8 kg that can be used is &pound;15.00 a kilo, not &pound;9.00. A 150 g portion therefore costs &pound;2.25, and the joint gives 12 of them.</p>
+<p>To serve 40 portions the cafe needs 6 kg ready to slice. At a 60% yield that means buying 10 kg, which costs &pound;90.00 at the same price a kilo.</p>
+<h2>The same joint at other yields</h2>
+<p>The table keeps the 3 kg joint at &pound;27.00 and changes only how much of it can be used.</p>
+<table><tr><th>Yield</th><th>Left to use</th><th>Cost of a usable kilo</th><th>Cost of a 150 g portion</th><th>Portions</th></tr>
+<tr><td>50%</td><td>1.5 kg</td><td>&pound;18.00</td><td>&pound;2.70</td><td>10</td></tr><tr><td>60%</td><td>1.8 kg</td><td>&pound;15.00</td><td>&pound;2.25</td><td>12</td></tr><tr><td>70%</td><td>2.1 kg</td><td>&pound;12.86</td><td>&pound;1.93</td><td>14</td></tr><tr><td>80%</td><td>2.4 kg</td><td>&pound;11.25</td><td>&pound;1.69</td><td>16</td></tr><tr><td>90%</td><td>2.7 kg</td><td>&pound;10.00</td><td>&pound;1.50</td><td>18</td></tr><tr><td>100%</td><td>3 kg</td><td>&pound;9.00</td><td>&pound;1.35</td><td>20</td></tr></table>
+<p class="small">Ten points of yield move the cost of a portion by more at the low end of the table than at the high end. A careless trim on an expensive ingredient costs more than it looks.</p>
+<h2>How to measure your own yield</h2>
+<ol><li>Weigh the ingredient as it arrives, in the state you paid for it.</li>
+<li>Prepare it the way you normally do: peel, trim, bone, and cook it if it is served cooked.</li>
+<li>Weigh what is left and ready to serve or to go into a recipe.</li>
+<li>Type both weights above. Use the same unit for both.</li></ol>
+<p>Use your own figures, not a table from a book. Yield changes with the supplier, the season, the cut, who is holding the knife and how long the tray stays in the oven. Measure the things you spend most on, and measure them again when the supplier or the method changes.</p>
+<h2>A yield over 100%</h2>
+<p>Rice, pasta, dried beans and oats take on water and weigh more cooked than dry. Type the dry weight as bought and the cooked weight as left to use, and the yield comes out above 100%: a cooked kilo costs less than a dry kilo. The sums are the same.</p>
+<h2>How it is worked out</h2>
+<ol><li>Yield is the weight left to use divided by the weight as bought, shown as a percentage to one decimal place.</li>
+<li>The cost of a usable kilo is what you paid divided by the weight left to use.</li>
+<li>The cost of a portion is what you paid, times the portion size, divided by the weight left to use. Under &pound;1 it is shown in pence to one decimal place.</li>
+<li>Portions from this piece is the weight left to use divided by the portion size, rounded down to whole portions.</li>
+<li>The amount to buy is the portions you need times the portion size, divided by the yield. It is rounded up to the next 10 g so that you are not left short.</li></ol>
+<h2>What the answer is, and is not</h2>
+<p>It is arithmetic on the weights and the price you type. It is a costing figure: it says nothing about nutrition, allergens or food safety, and it leaves out your time, energy, packaging and tax of every kind. It also assumes the next delivery behaves like the one you weighed.</p>
+<p>Looking for the yield on a rental property? That is a different sum: use the <a href="rental-yield-calculator.html">rental yield calculator</a>.</p>
+<h2>Costing a whole menu</h2>
+<p>One ingredient is quick to work out here. A menu has dozens, bought in different packs. The <a href="../tools/recipe-costing.html">Recipe and Menu Costing Workbook</a> (&pound;9) is an Excel file that keeps your ingredient prices in one list with a box for the usable part of each, costs every recipe from it with your time, overheads and packaging, and shows the margin on each. A yield of 100% or less from this page goes into that box as it stands.</p>
+<p>To price one cake with your time counted, use the <a href="cake-pricing-calculator.html">cake pricing calculator</a>. To turn a cost into a price at the margin you want, use the <a href="markup-margin-calculator.html">markup and margin calculator</a>.</p>
+<p class="small">Built with AI and tested with the worked figures on this page. A planning guide, not tax, legal or accounting advice, and not food safety advice. Last checked 14 December 2026.</p>
+<script>
+function foodYield(bought,usable,price,portionG,portions){
+if(!(bought>0)||!(usable>0))return null;
+function rn(x,p){var m=Math.pow(10,p);return Math.round(x*m+1e-9)/m}
+var y=usable/bought,o={pct:rn(y*100,1),lost:rn(bought-usable,3),lostPct:rn((1-y)*100,1),costBought:price>0?rn(price/bought,2):null,costUsable:price>0?rn(price/usable,2):null,
+portionCost:null,portionPence:null,fromThis:null,need:null,buy:null,buyCost:null};
+if(portionG>0){o.fromThis=Math.floor(usable*1000/portionG+1e-9);if(price>0){o.portionCost=rn(price*portionG/(usable*1000),2);o.portionPence=rn(price*portionG/(usable*10),1);}
+if(portions>0){var b=portions*portionG/1000*bought/usable;o.need=rn(portions*portionG/1000,3);o.buy=Math.ceil(b*100-1e-6)/100;if(price>0)o.buyCost=rn(b*price/bought,2);}}
+return o;}
+(function(){if(typeof document==='undefined')return;
+function n(id){var v=parseFloat(document.getElementById(id).value);return isFinite(v)&&v>0?v:0}
+function gbp(x){return '\u00a3'+x.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function kg(x){return x.toLocaleString('en-GB',{maximumFractionDigits:2})+' kg'}
+function pc(x){return x.toLocaleString('en-GB',{maximumFractionDigits:1})+'%'}
+function $(i){return document.getElementById(i)}
+function go(){var b=n('yb'),u=n('yu'),s=n('ys'),q=n('yn'),r=foodYield(b,u,n('yp'),s,q);
+if(!r){$('res').textContent=b>0?'Enter the weight left to use':'Enter the weight as bought';$('how').textContent='Type the weight you bought and the weight you were left with, both in kilograms.';
+$('res2').textContent='\u2013';$('how2').textContent='';$('res3').textContent='\u2013';$('how3').textContent='';return;}
+$('res').textContent=pc(r.pct);
+$('how').textContent='From '+kg(b)+' bought, '+kg(u)+' is left to use.'+(r.lost>0?' '+kg(r.lost)+' ('+pc(r.lostPct)+') is lost in trimming or cooking.':(r.lost<0?' It weighs '+kg(-r.lost)+' more than it did when bought, as dried foods do once cooked.':' Nothing is lost.'));
+if(r.costUsable===null){$('res2').textContent='Enter the price';$('how2').textContent='Type what you paid for the weight as bought to see what a usable kilo costs.';}
+else{$('res2').textContent=gbp(r.costUsable);$('how2').textContent='You paid '+gbp(r.costBought)+' a kilo as bought. Spread over the '+kg(u)+' you can use, that is '+gbp(r.costUsable)+' a kilo.';}
+if(r.fromThis===null){$('res3').textContent='No portion size typed';$('how3').textContent='Type the size of one portion in grams to see what a portion costs and how many this piece gives.';return;}
+var sg=s.toLocaleString('en-GB',{maximumFractionDigits:1})+' g';
+$('res3').textContent=r.portionCost===null?r.fromThis.toLocaleString('en-GB')+(r.fromThis===1?' portion':' portions'):(r.portionCost<1?r.portionPence.toLocaleString('en-GB',{maximumFractionDigits:1})+'p':gbp(r.portionCost))+' a portion';
+var t=r.fromThis===0?'This piece is smaller than one portion of '+sg+'.':'This piece gives '+r.fromThis.toLocaleString('en-GB')+(r.fromThis===1?' portion':' portions')+' of '+sg+'.';
+if(r.buy!==null)t+=' For '+q.toLocaleString('en-GB',{maximumFractionDigits:0})+(q===1?' portion':' portions')+' you need '+kg(r.need)+' ready to use, so buy at least '+kg(r.buy)+(r.buyCost!==null?': about '+gbp(r.buyCost)+' at the same price a kilo.':'.');
+$('how3').textContent=t;}
+['yb','yu','yp','ys','yn'].forEach(function(i){$(i).addEventListener('input',go);$(i).addEventListener('change',go)});go();})();
+if(typeof module!=='undefined')module.exports={foodYield:foodYield};
+</script></main>
+<footer><div class="wrap"><p>Wrensum. Spreadsheet tools for UK sole traders and small firms.</p>
+<p>Wrensum is a trading name of Adam Turner, sole trader, 138 Eden Vale Road, Westbury, Wiltshire, BA13 3QF. hello@wrensum.com</p>
+<p><a href="../terms.html">Refunds and terms</a></p>
+<p>These tools are built with AI and each one is tested with worked figures before release. They are planning and record-keeping aids, not accounting, legal or tax advice.</p></div></footer>
+</body></html>
